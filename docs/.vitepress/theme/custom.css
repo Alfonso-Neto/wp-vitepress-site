@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap');
+
+:root {
+  --home-bg-soft: #f2f7ff;
+  --home-bg-strong: #d8e9ff;
+  --home-bg-accent: #e4fff7;
+  --home-card-data-start: #0a428a;
+  --home-card-data-end: #0d97d5;
+  --home-card-bol-start: #163f7a;
+  --home-card-bol-end: #ffffff;
+  --home-ink: #1b2c45;
+  --home-muted: #5e728f;
+  --home-shadow: 0 18px 44px rgba(8, 39, 84, 0.18);
+}
+
+.Layout {
+  font-family: "Sora", "Segoe UI", sans-serif;
+}
+
+.VPHome {
+  position: relative;
+  background:
+    radial-gradient(900px 460px at 8% -8%, var(--home-bg-strong), transparent 65%),
+    radial-gradient(900px 380px at 94% -15%, var(--home-bg-accent), transparent 66%),
+    var(--home-bg-soft);
+}
+
+.VPHome::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(13, 70, 138, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: radial-gradient(circle at 50% 18%, #000 35%, transparent 82%);
+}
+
+.VPHome .VPHero {
+  padding-top: 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.VPHome .VPHero .name {
+  letter-spacing: 0.01em;
+  color: var(--home-ink);
+}
+
+.VPHome .VPHero .text {
+  font-weight: 800;
+  color: var(--home-ink);
+}
+
+.VPHome .VPHero .tagline {
+  max-width: 800px;
+  color: var(--home-muted);
+}
+
+.home-switchboard__hint {
+  text-align: center;
+  color: var(--home-muted);
+  font-weight: 600;
+  margin: 10px auto 0;
+}
+
+.home-switchboard {
+  display: grid;
+  gap: 18px;
+  margin: 18px 0 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  position: relative;
+  z-index: 1;
+}
+
+.home-tab {
+  color: #fff;
+  border-radius: 18px;
+  padding: 24px;
+  text-decoration: none;
+  box-shadow: var(--home-shadow);
+  transition: transform .24s ease, box-shadow .24s ease, filter .24s ease;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 234px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.home-tab::before {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  top: -60px;
+  right: -50px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.3), transparent 68%);
+}
+
+.home-tab::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 17px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+}
+
+.home-tab:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 52px rgba(8, 39, 84, 0.24);
+  filter: saturate(1.08);
+}
+
+.home-tab--datainfo {
+  background: blue;
+}
+
+.home-tab--boletec {
+  background: darkorange;
+}
+
+.home-tab__eyebrow {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.85;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.home-tab h2 {
+  color: whitesmoke;
+  margin: 0 0 6px;
+  font-size: 30px;
+  line-height: 1.1;
+  position: relative;
+  z-index: 1;
+}
+
+.home-tab h1 {
+  color: black;
+}
+
+.home-tab p {
+  margin: 0;
+  color: white;
+  max-width: 46ch;
+  position: relative;
+  z-index: 1;
+}
+
+.home-tab__cta {
+  color: white;
+  margin-top: auto;
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  font-weight: 700;
+  background: black;
+  padding: 9px 14px;
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .home-switchboard {
+    grid-template-columns: 1fr;
+  }
+
+  .home-tab {
+    min-height: 206px;
+  }
+}

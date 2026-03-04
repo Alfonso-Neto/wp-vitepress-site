@@ -1,0 +1,134 @@
+{
+  "scanned_markdown_files": 2037,
+  "unique_remote_image_urls": 10,
+  "downloaded": 0,
+  "reused_mirror": 0,
+  "skipped_non_image": 0,
+  "failed": 10,
+  "mappings": [
+    {
+      "source_url": "http://192.168.1.100:8082/img\\_produtos/caixa-arquivo-dellocolor-azul.png",
+      "status": "failed_request",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/192.168.1.100:8082/img\\_produtos/caixa-arquivo-dellocolor-azul.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/external/192.168.1.100:8082/img\\_produtos/caixa-arquivo-dellocolor-azul.png"
+      ],
+      "suggested_local_url": "/external/192.168.1.100:8082/img\\_produtos/caixa-arquivo-dellocolor-azul.png",
+      "referenced_by": [
+        "blog/totali/download-versoes/download-totali-pos/totali-pos-imagens-nos-grupos-de-produto.md"
+      ]
+    },
+    {
+      "source_url": "https://docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h15_02.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h15_02.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/images/2023/09/2023-09-08_17h15_02.png",
+        "wp-vitepress-site/docs/public/wp-content/uploads/2023/09/2023-09-08_17h15_02.png"
+      ],
+      "suggested_local_url": "/images/2023/09/2023-09-08_17h15_02.png",
+      "referenced_by": [
+        "blog/brc/release-notes/release-notes-versao-03-36-13.md"
+      ]
+    },
+    {
+      "source_url": "https://docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h15_28.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h15_28.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/images/2023/09/2023-09-08_17h15_28.png",
+        "wp-vitepress-site/docs/public/wp-content/uploads/2023/09/2023-09-08_17h15_28.png"
+      ],
+      "suggested_local_url": "/images/2023/09/2023-09-08_17h15_28.png",
+      "referenced_by": [
+        "blog/brc/release-notes/release-notes-versao-03-36-13.md"
+      ]
+    },
+    {
+      "source_url": "https://docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h15_43.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h15_43.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/images/2023/09/2023-09-08_17h15_43.png",
+        "wp-vitepress-site/docs/public/wp-content/uploads/2023/09/2023-09-08_17h15_43.png"
+      ],
+      "suggested_local_url": "/images/2023/09/2023-09-08_17h15_43.png",
+      "referenced_by": [
+        "blog/brc/release-notes/release-notes-versao-03-36-13.md"
+      ]
+    },
+    {
+      "source_url": "https://docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h24_05.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/docs.datainfo.inf.br/wp-content/uploads/2023/09/2023-09-08_17h24_05.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/images/2023/09/2023-09-08_17h24_05.png",
+        "wp-vitepress-site/docs/public/wp-content/uploads/2023/09/2023-09-08_17h24_05.png"
+      ],
+      "suggested_local_url": "/images/2023/09/2023-09-08_17h24_05.png",
+      "referenced_by": [
+        "blog/brc/release-notes/release-notes-versao-03-36-13.md"
+      ]
+    },
+    {
+      "source_url": "https://gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58769.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58769.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58769.png"
+      ],
+      "suggested_local_url": "/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58769.png",
+      "referenced_by": [
+        "blog/modulos/nfe/eme4-financeiro-novo-tipo-cobranca-pix-sicoob.md"
+      ]
+    },
+    {
+      "source_url": "https://gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58b38.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58b38.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58b38.png"
+      ],
+      "suggested_local_url": "/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b58b38.png",
+      "referenced_by": [
+        "blog/modulos/nfe/eme4-financeiro-novo-tipo-cobranca-pix-sicoob.md"
+      ]
+    },
+    {
+      "source_url": "https://gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59016.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59016.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59016.png"
+      ],
+      "suggested_local_url": "/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59016.png",
+      "referenced_by": [
+        "blog/modulos/nfe/eme4-financeiro-novo-tipo-cobranca-pix-sicoob.md"
+      ]
+    },
+    {
+      "source_url": "https://gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b597d6.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b597d6.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b597d6.png"
+      ],
+      "suggested_local_url": "/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b597d6.png",
+      "referenced_by": [
+        "blog/modulos/nfe/eme4-financeiro-novo-tipo-cobranca-pix-sicoob.md"
+      ]
+    },
+    {
+      "source_url": "https://gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59eb9.png",
+      "status": "failed_status_404",
+      "mirror_path": "wp-vitepress-site/public/site-mirror/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59eb9.png",
+      "forwarded_paths": [
+        "wp-vitepress-site/docs/public/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59eb9.png"
+      ],
+      "suggested_local_url": "/external/gesti.datainfo.inf.br/gesti/anexos/apontamento/2022099169_16861673076480df0b59eb9.png",
+      "referenced_by": [
+        "blog/modulos/nfe/eme4-financeiro-novo-tipo-cobranca-pix-sicoob.md"
+      ]
+    }
+  ]
+}
